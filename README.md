@@ -1,9 +1,10 @@
 # Kayen33
 
-I make datapacks for vanilla Minecraft Java Edition. No mods needed.
+I make datapacks and maps for vanilla Minecraft Java Edition. No mods needed.
 
-| Pack | What it does |
+| Project | What it does |
 | --- | --- |
+| [Left Alone](https://github.com/Kayen3333/Left-Alone) | Horror map for 1 to 4 players with real flashlights |
 | [K33 ForgeCraft](https://github.com/Kayen3333/K33-ForgeCraft) | Melt metal, cast it in moulds and forge tools from three parts |
 | [K33 Textures](https://github.com/Kayen3333/K33-Textures) | One resource pack for all my datapacks |
 
